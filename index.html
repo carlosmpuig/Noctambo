@@ -28,15 +28,17 @@ img{display:block;max-width:100%}
 
 .cielo{position:relative;min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;isolation:isolate}
 .cielo canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.dice{padding:clamp(28px,9vh,110px) var(--m) 0}
-.dice p{font-size:clamp(1.25rem,2.1vw,1.7rem);line-height:1.35;max-width:22em;margin:1.3rem 0 2rem;text-shadow:0 1px 18px rgba(12,6,34,.35)}
+.dice{padding:clamp(28px,7vh,84px) var(--m) 0}
+.dice p{font-size:clamp(1.25rem,2.1vw,1.7rem);line-height:1.35;max-width:24em;margin-top:1.3rem;text-shadow:0 1px 18px rgba(12,6,34,.35)}
+.dice p.mas{font-size:1.1rem;line-height:1.5;max-width:35em;margin-top:.9rem}
+.dice .bajar{margin-top:1.8rem}
 .bajar{display:inline-flex;align-items:center;gap:.65em;min-height:60px;padding:0 1.7em 0 1.4em;border-radius:30px;background:var(--luna);color:#1b1038;font:700 1.16rem/1 Bricolage,system-ui,sans-serif;letter-spacing:-.01em;text-decoration:none;transition:background .15s}
 .bajar:hover{background:#fff}
 .bajar:active{background:#f3dfb4}
 .bajar svg{width:1.35em;height:1.35em}
 .junto{display:block;margin-top:.9rem;font-size:1rem;color:var(--tinta)}
 
-.hora{position:relative;height:clamp(200px,31vh,290px)}
+.hora{position:relative;margin-top:130px;height:clamp(200px,31vh,290px)}
 .hora output{position:absolute;left:var(--m);bottom:22px;font:700 1.05rem/1.2 Atkinson,system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .hora span{position:absolute;right:var(--m);bottom:22px;font-size:1rem;line-height:1.2;text-align:right}
 .hora input{position:absolute;inset:0 0 56px;width:100%;height:calc(100% - 56px);margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
@@ -89,6 +91,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 28px;padding:28px 0;border-top:1p
 footer nav a{padding:8px 0;color:var(--tinta)}
 
 @media(min-width:860px){
+ .hora{margin-top:0;height:clamp(170px,24vh,270px)}
+ h1{font-size:min(15.5vw,12.5rem,23vh)}
+ .dice{padding-top:clamp(28px,6vh,84px)}
+ .cielo{min-height:max(min(100svh,980px),720px)}
  .musica>div:first-child{grid-template-columns:1.1fr 1fr;align-items:end;column-gap:6vw}
  .fila{overflow:visible;justify-content:space-between;padding-top:90px}
  .fila figure{flex:1 1 0;max-width:330px}
@@ -117,7 +123,9 @@ footer nav a{padding:8px 0;color:var(--tinta)}
  <canvas aria-hidden="true"></canvas>
  <div class="dice">
   <h1>Noctambo</h1>
-  <p>Tu música y tus videos en Android. Sin internet, sin anuncios y sin cuentas.</p>
+  <p>Este es mi reproductor de música y video para Android. Sin internet, sin anuncios y sin cuentas.</p>
+  <p class="mas">La idea: hacer un reproductor propio que me ofreciera todas las libertades que no me brindaba ningún otro, pensado para ser lo más ligero posible, en memoria, en RAM y visualmente.</p>
+  <p class="mas">Aún no es oficial y puede estar sujeto a errores. Ayúdame a hacer de Noctambo el reproductor multimedia offline más completo, totalmente gratis.</p>
   <a class="bajar" data-apk href="#instalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>Descargar Noctambo</a>
   <small class="junto"><span data-version></span>Ocupa 1 MB. Para Android 6 o posterior.</small>
  </div>
@@ -236,7 +244,7 @@ const PROYECTO='';
 
 // ---- El cielo: los mismos astros que dibuja la aplicación ----
 (()=>{
- const cab=document.querySelector('.cielo'),cv=cab.querySelector('canvas'),zona=document.querySelector('.hora'),ra=zona.querySelector('input'),sal=zona.querySelector('output'),g=cv.getContext('2d');
+ const cab=document.querySelector('.cielo'),cv=cab.querySelector('canvas'),zona=document.querySelector('.hora'),dice=cab.querySelector('.dice'),ra=zona.querySelector('input'),sal=zona.querySelector('output'),g=cv.getContext('2d');
  const tope=(v,a,b)=>Math.max(a,Math.min(b,v)),rgba=(c,a)=>`rgba(${c[0]},${c[1]},${c[2]},${a})`,mezc=(a,b,q)=>a.map((v,i)=>Math.round(v+(b[i]-v)*q));
  // Hora, arriba, horizonte, suelo de la página, fondo de las franjas, estrellas, altura del sol, luna
  const N=[[17,10,44],[58,30,104],[27,16,56],[18,10,40],1,-1,1],D=[[24,92,178],[126,190,232],[16,50,98],[10,36,74],0,1,0];
@@ -268,9 +276,9 @@ const PROYECTO='';
   s.setProperty('--suelo',rgba(m[3],1));s.setProperty('--hondo',rgba(m[4],1));g.globalAlpha=1;
   const l=g.createLinearGradient(0,0,0,h);l.addColorStop(0,rgba(m[1],1));l.addColorStop(.8,rgba(m[2],1));l.addColorStop(1,rgba(mezc(m[2],m[3],.45),1));g.fillStyle=l;g.fillRect(0,0,w,h);
   let z=7;const az=()=>(z=(z*16807)%2147483647)/2147483647;if(m[5]>.01)for(let i=0;i<(gr?150:80);i++){const x=az()*w,y=az()*h*.8,t=.5+az()*1.1;g.globalAlpha=(.2+az()*.7)*(1-y/h)*m[5];g.fillStyle=i%6?'#fff':'#c98aff';g.beginPath();g.arc(x,y,t,0,7);g.fill()}
-  const R=gr?Math.min(w*.062,92):Math.min(w*.105,46),X=w*(gr?.82:.78),arr=h*(gr?.34:.47),hor=base-rz*.22;
+  const R=gr?Math.min(w*.062,92):Math.min(w*.105,46),X=w*(gr?.82:.78),arr=gr?h*.34:dice.offsetTop+dice.offsetHeight+R+34,hor=base-rz*.22;
   const lu=tope(m[7]*2-1,0,1);if(lu>.01){g.globalAlpha=lu;luna(X,arr+(1-lu)*h*.3,R,fase(Date.now()));g.globalAlpha=1}
-  if(m[6]>-.8){const u=tope(m[6],-1,1),y=hor+(arr-hor)*u;g.globalAlpha=tope((u+.8)*2.5,0,1);sol(X,y,R*.9,1-tope(u,0,1));g.globalAlpha=1;const a=tope((u-.1)*1.6,0,1);nube(X+R*1.25,y+R*.8,R*.66,.95*a);nube(w*(gr?.58:.4),gr?y+R*2.1:y-R*1.1,R*.4,.5*a);if(gr)nube(w*.93,y-R*1.3,R*.5,.4*a)}
+  if(m[6]>-.8){const u=tope(m[6],-1,1),y=hor+(arr-hor)*u;g.globalAlpha=tope((u+.8)*2.5,0,1);sol(X,y,R*.9,1-tope(u,0,1));g.globalAlpha=1;const a=tope((u-.1)*1.6,0,1);nube(X+R*1.25,y+R*.8,R*.66,.95*a);nube(w*(gr?.58:.4),gr?h*.66:y-R*.5,R*.4,.5*a);if(gr)nube(w*.93,y-R*1.3,R*.5,.4*a)}
   // El horizonte es la barra del día: lo que ya ha pasado, lleno
   const paso=gr?13:8,n=Math.floor(w/paso),v=min/1439;for(let i=0;i<n;i++){const al=altura(i,n)*rz*.5,x=i*w/n+paso*.18,an=w/n-paso*.36;g.fillStyle=(i+.5)/n<=v?'rgba(255,244,220,.92)':'rgba(255,244,220,.26)';g.beginPath();g.rect(x,base-al,an,al);g.fill()}
   const f=.5-.5*Math.cos(v*2*Math.PI),r=gr?15:13,x=tope(v*w,r*1.6,w-r*1.6);g.beginPath();g.arc(x,base,r*1.35,0,7);g.fillStyle='#1b1038';g.fill();
