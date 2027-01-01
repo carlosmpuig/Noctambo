@@ -2,11 +2,11 @@
 
 Reproductor de música y video para Android. Sin internet, sin anuncios y sin cuentas.
 
-![Menú, Música, reproductor, Video, Sonido y Apariencia](capturas.jpg)
+![Menú, álbumes, reproductor, visualizador, Video y Resumen](capturas.jpg)
 
-- **Versión actual:** 3.4.1 · [todos los cambios](CAMBIOS.md)
+- **Versión actual:** 4.3.1 · [todos los cambios](CAMBIOS.md)
 - **Funciona en:** Android 6 o posterior
-- **Tamaño del APK:** 0,7 MB
+- **Tamaño del APK:** 1 MB
 
 ## Instalar
 
@@ -17,11 +17,15 @@ Reproductor de música y video para Android. Sin internet, sin anuncios y sin cu
 ## Qué hace
 
 ### Música
-- Canciones, álbumes, artistas, listas, carpetas y videos musicales, con índice lateral por letra o fecha.
+- Canciones, álbumes, artistas, listas, carpetas, videos musicales y audiolibros, con índice lateral por letra o fecha.
+- Cada pestaña en línea, lista o cuadrícula; se cambia pellizcando.
 - Reproducción sin pausas entre canciones o con fundido cruzado.
 - Letras del archivo o en `.lrc`, con sincronización a mano, palabra a palabra.
 - Mezcla inteligente, repetición A-B, marcas, temporizador y creador de tonos.
 - Edición de título, artista, álbum y carátula.
+- Cuatro visualizadores que siguen la música.
+- La canción encima de la pantalla de bloqueo, con cinco estilos: carátula, vinilo, onda, letra o cielo.
+- Compartir una canción como imagen o como archivo.
 
 ### Video
 - Carpetas, colecciones automáticas, géneros, listas y «Seguir viendo». Reconoce series y capítulos por el nombre.
@@ -33,9 +37,11 @@ Reproductor de música y video para Android. Sin internet, sin anuncios y sin cu
 - Ecualizador de 10 bandas y modo experto, ambientes, modo noche y mezcla para auriculares.
 - Perfiles completos y ajustes distintos para cada salida de audio.
 - Velocidad y tono independientes.
+- Volumen extra hasta el 200 %.
 
 ### Resumen
 - Minutos, canciones, artistas y momentos destacados, por mes y por año.
+- Tarjeta del mes o del año para guardar o compartir, con lo que tú elijas.
 - Tiempo de reproducción que ya tenías en otras aplicaciones, guardado aparte.
 
 ### Apariencia
@@ -45,6 +51,10 @@ Reproductor de música y video para Android. Sin internet, sin anuncios y sin cu
 
 - **Listas:** se importan desde archivos M3U, M3U8 y PLS, o compartiendo las canciones con Noctambo desde la otra aplicación.
 - **Tiempo de reproducción:** se añade a mano en Resumen, una entrada por aplicación.
+
+## Si te pierdes
+
+En **Ajustes › Ayuda** está la Guía, que explica cada botón, tiene buscador, y «Enséñame» te lleva hasta lo que buscas.
 
 ## Formatos
 
@@ -67,7 +77,7 @@ La aplicación **no tiene permiso de internet**: nada puede salir del teléfono 
 | Leer audio y video (almacenamiento, en Android 12 o anterior) | Mostrar y reproducir tus archivos |
 | Escribir en el almacenamiento (Android 10 o anterior) | Guardar listas y editar canciones |
 | Notificación de reproducción y mantener activo el procesador | Seguir sonando con la pantalla apagada |
-| Mostrar sobre otras aplicaciones | Ventana flotante propia. Opcional |
+| Mostrar sobre otras aplicaciones | Ventana flotante propia y, desde Android 10, que la pantalla de bloqueo salga sola. Opcional |
 | Modificar ajustes del sistema | Poner una canción como tono. Opcional |
 
 ## Estado
