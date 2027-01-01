@@ -6,6 +6,159 @@ Los cambios van del más nuevo al más antiguo. De las primeras versiones (1.0 a
 
 ---
 
+## 4.3.1
+
+**Corregido**
+- La pantalla de bloqueo podía no volver a salir si se encendía el teléfono poco después de apagarlo, sobre todo al venir de otra aplicación.
+- Si se cambiaba su aspecto en Ajustes, alguna vez seguía saliendo el anterior.
+
+## 4.3
+
+**Cambiado**
+- **La pantalla de bloqueo tiene ahora los estilos de las tarjetas para compartir:** Carátula, Vinilo, Onda, Letra y Cielo, cada uno con el color de la carátula, oscuro o claro, y con la hora, el álbum y las veces escuchada si se quiere.
+- Se elige igual que al compartir: en Ajustes › Apariencia › Pantalla de bloqueo, «Elegir cómo se ve», deslizando para cambiar de estilo.
+- En Onda, la propia onda es la barra: se toca o se arrastra para moverse por la canción.
+- En Letra se ven también los versos que vienen.
+
+**Quitado**
+- Los visualizadores en la pantalla de bloqueo, para gastar menos batería: ahí ya no se mueve nada, solo se pone al día una vez por segundo y, en pausa, una por minuto. Dentro de la aplicación siguen igual. Quien tuviera uno puesto verá la carátula.
+
+## 4.2.1
+
+**Corregido**
+- Al bajar un menú con el dedo daba tirones, y al soltarlo se paraba un momento antes de irse. Ahora sigue al dedo exactamente y se va con su impulso.
+
+**Mejorado**
+- Los menús y los apartados de Ajustes, como Apariencia, entran y salen ya dibujados, sin volver a dibujarse en cada imagen.
+
+## 4.2
+
+**Añadido**
+- **Línea, lista o cuadrícula.** Canciones, Álbumes y Artistas se pueden ver de las tres formas, y cada pestaña guarda la suya. Se cambia pellizcando con dos dedos o con los iconos del menú de ordenar.
+- En Video, lo mismo en la pestaña Todos y dentro de carpetas, colecciones y listas, que guardan su vista aparte.
+- El cambio sigue a los dedos y se puede interrumpir: si se cambia de idea, vuelve desde donde está. Lo que se estaba mirando se queda en su sitio.
+
+**Cambiado**
+- Los álbumes se ven más pequeños, en proporción con las canciones y los artistas: cuatro, tres o dos por fila según el tamaño de la interfaz.
+
+**Corregido**
+- Con la interfaz en Grande, «Reproducir» y «Mezcla inteligente» no cabían en sus botones.
+
+## 4.1.5
+
+**Corregido**
+- La pantalla de bloqueo de la canción volvía a salir si se quitaba con los botones del teléfono. Ahora sale una sola vez cada vez que se apaga el teléfono, se quite como se quite.
+
+**Cambiado**
+- En esa pantalla ya no se ven los botones de atrás, inicio y recientes. Se sale deslizando hacia arriba.
+
+## 4.1.4
+
+**Corregido**
+- La pantalla de bloqueo de la canción volvía a salir después de quitarla para desbloquear. Ahora no vuelve hasta que se apaga otra vez el teléfono.
+
+**Cambiado**
+- «Ayuda» es un apartado más de Ajustes, el último, con su propia página.
+
+## 4.1.3
+
+**Corregido**
+- La pantalla de bloqueo, ya preparada, podía quitarse sola justo al encender y tener que abrirse otra vez.
+- Con el teléfono apagado, la pantalla de bloqueo podía seguir moviendo el visualizador sin verse. Ahora no dibuja nada hasta que se enciende.
+
+## 4.1.2
+
+**Añadido**
+- En la pantalla de bloqueo, la barra de la canción se puede tocar o arrastrar para adelantar o atrasar.
+
+**Corregido**
+- La pantalla de bloqueo podía tardar unos cinco segundos en salir, también al apagar dentro de Noctambo. Se pide por dos caminos y, si al encender todavía no está, se vuelve a pedir.
+- Con la pantalla apagada, la canción nueva se deja preparada: al encender ya no asoma la anterior.
+- Al abrir la aplicación, la curva del ecualizador del menú salía un momento con el color de la última vez.
+
+## 4.1.1
+
+**Corregido**
+- La lista de Canciones podía quedarse vacía aunque la música estuviera leída. Ahora cada lista confirma que ha llegado; si no, se manda otra vez, y si sigue fallando queda apuntado en el informe de error.
+- Al salir con «atrás» y volver a entrar muy rápido, el reproductor podía dejar de recibir avisos.
+- En audiolibros y MP3 largos, avanzar o retroceder 15 segundos podía saltar más de un minuto. Ahora el salto va al punto exacto.
+- Los videos ya empezados tardaban más en mostrar imagen que los nuevos. Siguen desde una imagen cercana y, mientras se abren, se ve la miniatura en lugar del negro.
+- «Detalles» y «Compartir archivo» tenían el mismo icono.
+
+**Añadido**
+- Deslizar hacia abajo en Música y en Video actualiza la lista.
+
+**Mejorado**
+- La biblioteca se recuerda de una vez para otra: al abrir se enseña la última y después se comprueban los cambios.
+- La pantalla de bloqueo se prepara en cuanto se apaga el teléfono, para que esté puesta al encenderlo. También al apagarlo justo después de salir de Noctambo.
+- Halo, Onda y Barras gastan menos. El cálculo del sonido que los mueve cuesta la mitad.
+- La barra de volumen la dibuja Android y ya no va a tirones con el visualizador puesto.
+- El giro del video mueve menos cosas a la vez.
+- Las carátulas de todas las listas comparten tres hilos, que se cierran cuando no hacen falta.
+
+**Cambiado**
+- El video ya no gira solo: lo gira el usuario con su botón. El giro según el video queda como opción en Preferencias del video.
+- La Ayuda sale directamente al final de Ajustes: Guía, tutoriales, presentación, traer de otra app e informe de error.
+
+**Quitado**
+- La opción «Menú y listas › Versión anterior».
+
+## 4.1
+
+**Añadido**
+- **Pantalla de bloqueo**: la canción a pantalla completa encima del bloqueo, con la hora y los controles. Ocho estilos (como la app, carátula, redonda, vinilo, halo, barras, onda o letra) y tres fondos. Sale al tocar la notificación o, si se activa, sola al encender la pantalla. Deslizar a los lados cambia de canción y hacia arriba desbloquea. Se elige en Ajustes › Apariencia › Pantalla de bloqueo.
+- **Compartir canción**: una sola opción en lugar de «Crear tarjeta» y «Compartir archivo». Se abre con la imagen de la canción y permite compartirla, guardarla o enviar el archivo de audio. En las letras, «Compartir letra».
+- **Tipo de notificación** en Ajustes › General: la normal o una compatible, más sencilla, para los teléfonos que no enseñan bien la primera. Si la normal falla, la compatible entra sola.
+- Tutorial corto del visualizador, la primera vez que se usa.
+
+**Mejorado**
+- La notificación se cambia una sola vez con cada toque y ya no espera a la carátula: el nombre llega primero. También da el título y el artista con las etiquetas que buscan las pantallas de bloqueo de algunos fabricantes.
+- Con el teléfono desbloqueado, tocar la notificación abre la canción.
+- El visualizador se queda puesto al salir del reproductor y al cerrar la aplicación. Solo se dibuja con la canción o la pantalla de bloqueo a la vista.
+- En el visualizador hay que deslizar más lejos para cambiar de canción, así no cambia al tocarlo.
+- La cola de reproducción de los videos usa la misma lista que la de música, con miniaturas, y va igual de fluida al ordenar.
+- **Modo reposo**: fuera de la pantalla, la aplicación revisa su estado con mucha menos frecuencia; al minuto suelta las imágenes que no hacen falta y, sin música, detiene los relojes de la interfaz.
+- Con el ahorro de batería del teléfono, los visualizadores van a la mitad de imágenes por segundo.
+
+**Cambiado**
+- En las instalaciones nuevas, la barra de avance es la combinada: una línea que muestra la onda al arrastrar. Quien ya tenía otra la conserva.
+
+## 4.0.1
+
+**Corregido**
+- Al abrir la aplicación, los colores salían un momento en morado antes de pasar a los del tema elegido.
+
+## 4.0 · Pantallas nativas
+
+La 4.0 se instala encima de la 3.4.1 y conserva listas, estadísticas y ajustes.
+
+**Mejorado**
+- Todas las pantallas se dibujan ahora con piezas de Android. Las listas, las pestañas y las animaciones van mucho más fluidas.
+- La onda de la canción sale aproximada enseguida y se va afinando. La de la canción siguiente se prepara por adelantado.
+- El visualizador ya no se desliza al cambiar de canción: se recoge, cambia la carátula y vuelve a abrirse. Al pasar de un visualizador a otro, uno se transforma en el siguiente.
+- Un toque en el centro cambia de visualizador. Manteniendo pulsado se ven los cuatro a la vez para elegir.
+- Sol, atardecer, luna y eclipse redibujados.
+- Si Android cierra la aplicación mientras se usa otra, al volver se sigue en la misma pantalla y a la misma altura de la lista.
+
+**Añadido**
+- **Guía** en Ajustes: explica cada botón, tiene buscador y «Enséñame» lleva hasta lo que se busca.
+- **Guardar resumen**: una tarjeta del mes o del año con el tamaño, el fondo y los datos que se elijan, para guardarla o compartirla.
+- Pestaña **Audiolibros**: recuerda por dónde va cada libro, con capítulos y velocidad propia.
+- Volumen extra hasta el 200 %, con aviso.
+- Audios de WhatsApp y Telegram, notas de voz aparte y carpetas añadidas a mano.
+- Quitar la sincronización de una letra, y elegir entre guardar, repetir o descartar al terminar.
+- Interruptor para la fila de lo reciente en el menú.
+- El último informe de error queda en Ajustes › General. Solo sale del teléfono si se comparte.
+
+**Corregido**
+- En los álbumes, una canción sin número de disco salía delante de la primera.
+- La lista de Favoritas no se ponía al día al momento.
+- El color del tema iba a tirones al arrastrar la barra.
+- El teléfono vibraba al pasar de Música a Video y al empezar a deslizar desde el índice de letras.
+
+**Cambiado**
+- Tras pausar la música, la aplicación sigue activa diez minutos para que Android no la cierre. Hasta Android 12, en ese rato la notificación se quita con su cruz, no deslizando.
+
 ## 3.4.1
 
 **Corregido**
@@ -196,4 +349,8 @@ Lo siguiente está probado en simulador, pero todavía no en variedad de disposi
 - Recibir una lista entera desde Lark Player, completa y en orden.
 - La ventana flotante propia.
 - El audio al pasar entre un video musical y su imagen.
-- La fluidez de la 3.4 en teléfonos modestos.
+- La fluidez de la 4.0 en teléfonos distintos del Samsung Galaxy con Android 9 en el que se ha probado.
+- Por qué la lista de Canciones salía vacía en un teléfono: no se ha podido repetir. La 4.1.1 lo repara y apunta la causa.
+- Cuánto tarda la aplicación en abrir con la biblioteca recordada, y que la pantalla de bloqueo salga sin espera (4.1.5), en teléfonos reales.
+- La pantalla de bloqueo y la notificación de la 4.1 en cada fabricante. En algunos teléfonos, Android pide desbloquear antes de abrir nada desde la notificación.
+- Los lectores de pantalla todavía no leen bien las pantallas nativas.
