@@ -1,6 +1,10 @@
 # Noctambo
 
-Este es mi reproductor de música y video para Android. Sin internet, sin anuncios y sin cuentas. La idea: hacer un reproductor propio que me ofreciera todas las libertades que no me brindaba ningun otro, pensado para ser lo mas ligero posible, en memoria, en RAM, y visualmente. Aun no es oficial y puede estar sujeto a errores. Ayudame a hacer de Noctambo el reproductor multimedia offline mas completo, totalmente gratis.
+Este es mi reproductor de música y video para Android. Sin internet, sin anuncios y sin cuentas.
+
+La idea: hacer un reproductor propio que me ofreciera todas las libertades que no me brindaba ningún otro, pensado para ser lo más ligero posible, en memoria, en RAM y visualmente.
+
+Aún no es oficial y puede estar sujeto a errores. Ayúdame a hacer de Noctambo el reproductor multimedia offline más completo, totalmente gratis.
 
 ![Menú, álbumes, reproductor, visualizador, Video y Resumen](capturas.jpg)
 
