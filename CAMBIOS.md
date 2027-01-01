@@ -6,6 +6,12 @@ Los cambios van del más nuevo al más antiguo. De las primeras versiones (1.0 a
 
 ---
 
+## 4.3.2
+
+**Corregido**
+- En los Xiaomi, Redmi y POCO, la pantalla de bloqueo de la canción salía después de desbloquear y se cerraba sola. Esos teléfonos tienen un permiso propio para salir encima del bloqueo: ahora la aplicación avisa de que falta y lleva a activarlo.
+- En cualquier teléfono, si no ha podido salir a tiempo, ya no asoma al desbloquear.
+
 ## 4.3.1
 
 **Corregido**
