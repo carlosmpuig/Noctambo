@@ -8,7 +8,7 @@ Aún no es oficial y puede estar sujeto a errores. Ayúdame a hacer de Noctambo 
 
 ![Menú, álbumes, reproductor, visualizador, Video y Resumen](capturas.jpg)
 
-- **Versión actual:** 4.3.2 · [todos los cambios](CAMBIOS.md)
+- **Versión actual:** 4.4 · [todos los cambios](CAMBIOS.md)
 - **Funciona en:** Android 6 o posterior
 - **Tamaño del APK:** 1 MB
 

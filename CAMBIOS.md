@@ -6,6 +6,26 @@ Los cambios van del más nuevo al más antiguo. De las primeras versiones (1.0 a
 
 ---
 
+## 4.4
+
+Una versión para que Noctambo aguante en cualquier teléfono. Se ha probado contra un Android simulado que se porta como 22 marcas distintas y que falla a propósito en cada cosa que la aplicación le pide.
+
+**Nuevo**
+- **Este teléfono**, en Ajustes › Ayuda: revisa si el tuyo tiene algo puesto que pueda cortar la música, da los pasos para cada marca (Samsung, Xiaomi, Redmi, POCO, Huawei, Honor, OPPO, realme, OnePlus, vivo, Tecno, Infinix, itel, ASUS, Sony, Nokia…) y abre el ajuste que toca. Desde Android 11 dice también por qué se cerró la aplicación las últimas veces.
+
+**Corregido**
+- Las canciones recién copiadas podían no salir en la lista mientras Android no terminaba de mirarlas. Ahora salen, y si Android las dejó a medias se le pide que las repase.
+- En Android 15 y posteriores, con la aplicación cerrada o tras un rato en pausa, el botón de los auriculares podía no hacer nada.
+- Si el sonido del teléfono se reiniciaba a mitad de una canción, el tiempo saltaba hacia atrás.
+- En teléfonos donde la salida de sonido no está disponible o no admite la calidad de siempre, la aplicación se cerraba al abrirse. Ahora prueba otra y, si no hay, espera a que la haya.
+- Si el «WebView» de Android se está actualizando o está desactivado, lo explica en vez de cerrarse.
+- Si un teléfono rechaza la notificación de música y cierra la aplicación, la siguiente vez se usa la sencilla. Hasta Android 12.
+- Hay teléfonos que invierten los colores de las aplicaciones por su cuenta: con Noctambo ya no.
+- Muchos otros fallos del sistema que antes cerraban la aplicación ahora solo se apuntan, y la música sigue.
+
+**Mejorado**
+- La onda de cada canción solo se calcula cuando se va a ver: con la pantalla apagada o en otra aplicación ya no gasta en eso.
+
 ## 4.3.2
 
 **Corregido**
